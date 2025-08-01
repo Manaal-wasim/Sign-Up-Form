@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up Form Using BootStrap</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+</head>
+<style>
+    body{
+        display: flex;
+        background-image: url(bg.jpg);
+        background-size: cover;
+        background-repeat: no-repeat;
+        flex-direction: column;
+        align-items: center;
+        height:100vh;
+        justify-content: center;
+    }
+</style>
+
+<body>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+        crossorigin="anonymous"></script>
+    <div class="container mt-5" style="width:500px">
+        <h2>Sign Up Form</h2>
+        <form action="signup.php" method="post">
+            <div class="mb-3 mt-3">
+                <label for="username" class="form-label">Username:</label><br>
+                <input type="text" class="form-control" id="username" name="username" placeholder="Enter Username"
+                    required><br>
+            </div>
+            <div class="mb-3">
+                <label for="pwd" class="form-label">Password:</label><br>
+                <input type="password" class="form-control" id="pwd" name="pwd" placeholder="Enter Password"
+                    required><br>
+            </div>
+            <div class="row g-3">
+                <div class="col">
+                    <label for="fname" class="form-label">First Name:</label><br>
+                    <input type="text" class="form-control" id="fname" name="fname" placeholder="Enter First Name"
+                        required><br>
+                </div>
+                <div class="col">
+                    <label for="lname" class="form-label">Last Name:</label><br>
+                    <input type="text" id="lname" name="lname" class="form-control" placeholder="Enter Last Name"
+                        required><br>
+                </div>
+            </div>
+            <div class="mb-3">
+                <label for="email" class="form-label">E-mail:</label><br>
+                <input type="email" class="form-control" id="email" name="email" placeholder="Enter Email" required><br>
+            </div>
+            <button type="submit" class="btn btn-success w-100">Submit</button>
+        </form>
+    </div>
+</body>
+
+</html>
